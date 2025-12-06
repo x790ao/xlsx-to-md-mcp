@@ -1,0 +1,16 @@
+[project]
+name = "mcp-xlsx-to-md-server"
+version = "0.1.0"
+description = "MCP server for converting XLSX spreadsheets to Markdown tables"
+requires-python = ">=3.12"
+readme = "README.md"
+license = { text = "MIT" }
+
+[project.dependencies]
+openpyxl = "^3.1.5"
+pytest = "^9.0.2"
+mcp = "^1.10.1"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
